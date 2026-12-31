@@ -1,3 +1,7 @@
+# Version 2
+
+See [UPGRADE-V2.md](UPGRADE-V2.md) for upgrade, PDF/Word slots and comments instructions. Version 2 replaces the original procedure-template pages; the previous README below is retained for initial setup context.
+
 # Surface Science Knowledge Hub
 
 A static, GitHub Pages-ready training and documentation portal for the two instruments Omicron and CREATEC, with one shared Data Analysis section. This is a research-group draft, not an official Queen’s University site.
